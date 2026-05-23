@@ -1,0 +1,41 @@
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+
+  height: 50px;
+
+  background: var(--bg-footer);
+  border-top: var(--border-footer);
+
+  z-index: 3;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 20px;
+
+  box-shadow: 0 -2px 6px rgba(0,0,0,0.2);
+}
+
+.footer-left {
+  color: var(--text-subtle);
+  font-size: 13px;
+}
+
+.footer-right {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-right span {
+  cursor: pointer;
+  color: var(--text-subtle);
+  font-size: 13px;
+}
+
+.footer-right span:hover {
+  color: var(--text-main);
+}

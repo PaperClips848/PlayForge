@@ -1,0 +1,42 @@
+.continue-playing {
+  padding: 10px;
+}
+
+.continue-button {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  padding: 12px;
+
+  border-radius: 10px;
+
+  background: var(--theme-primary-gradient);
+
+  cursor: pointer;
+
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.continue-button:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 0 10px var(--theme-primary); /* ✅ FIX */
+}
+
+.continue-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-main); /* ✅ FIX */
+}
+
+.continue-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  color: var(--text-subtle);
+  font-size: 13px;
+}

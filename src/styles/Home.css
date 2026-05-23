@@ -1,0 +1,78 @@
+
+/* ================= CONTENT ================= */
+.content {
+  margin-top: 70px;
+  margin-bottom: 50px;
+
+  margin-left: 300px;
+  margin-right: 300px;
+
+  padding: 20px;
+  color: var(--text-main);
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+
+  gap: 80px;
+
+  align-items: flex-start;
+}
+
+.card-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  align-items: center;
+}
+
+/* Section titles */
+.section-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-main);
+
+  margin-bottom: 10px;
+}
+
+
+.welcome-title {
+  font-size: 35px;
+  font-weight: 800;
+  color: var(--text-main);
+
+  margin-bottom: 20px;
+}
+
+/* Gradient text */
+
+.gradient-text {
+  background: var(--theme-primary-gradient);
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  text-shadow: none; /* ✅ FIX */
+}
+
+
+.welcome-subtitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-subtle);
+
+  margin-top: -10px; /* pulls it closer to title */
+  margin-bottom: 30px;
+
+  letter-spacing: 0.02em;
+}
+
+.content-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  margin-bottom: 20px;
+}

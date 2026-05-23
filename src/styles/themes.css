@@ -1,0 +1,195 @@
+/* ===================================================== */
+/* ================= ROOT DEFAULT THEME ================= */
+/* ===================================================== */
+
+:root {
+
+  /* ===== PRIMARY (UPDATED ✅) ===== */
+  --theme-primary: #f59e0b;
+
+  --theme-primary-light: #fbbf24;   /* lighter amber */
+  --theme-primary-dark: #d97706;    /* deeper orange */
+
+  --theme-primary-gradient: linear-gradient(
+    135deg,
+    var(--theme-primary-light),
+    var(--theme-primary),
+    var(--theme-primary-dark)
+  );
+
+  /* ===== BACKGROUND ===== */
+  --bg-main: #080808;
+  --bg-topbar: #1f1e1e;
+  --bg-sidebar: #141414;
+  --bg-accent: #1f1f1f;
+  --bg-footer: #1f1e1e;
+
+  /* ===== TEXT ===== */
+  --text-main: #ffffff;
+  --text-subtle: #aaaaaa;
+
+  /* ===== BORDERS ===== */
+  --border-color: #2a2a2a;
+
+  --border-topbar: 1px solid var(--border-color);
+  --border-sidebar: 1px solid var(--border-color);
+  --border-footer: 1px solid var(--border-color);
+}
+
+
+
+/* ===================================================== */
+/* ================= BLACKOUT THEME ===================== */
+/* ===================================================== */
+
+.theme-blackout {
+
+  --theme-primary: #ffffff;
+  --theme-primary-light: #ffffff;
+  --theme-primary-dark: #cccccc;
+
+  --theme-primary-gradient: linear-gradient(
+    135deg,
+    #ffffff,
+    #ffffff,
+    #cccccc
+  );
+
+  --bg-main: #000000;
+  --bg-topbar: #000000;
+  --bg-sidebar: #000000;
+  --bg-accent: #000000;
+  --bg-footer: #000000;
+
+  --text-main: #ffffff;
+  --text-subtle: #888888;
+
+  /* ✅ borders now use theme primary */
+  --border-color: #ffffff;
+}
+
+
+
+/* ===================================================== */
+/* ================= LIGHT THEME ======================== */
+/* ===================================================== */
+
+.theme-light {
+
+  --theme-primary: #4da3ff;
+  --theme-primary-light: #8cc4ff;
+  --theme-primary-dark: #2d7fd9;
+
+  --theme-primary-gradient: linear-gradient(
+    135deg,
+    var(--theme-primary-light),
+    var(--theme-primary),
+    var(--theme-primary-dark)
+  );
+
+  --bg-main: #f5f5f5;
+  --bg-topbar: #ffffff;
+  --bg-sidebar: #ffffff;
+  --bg-accent: #f0f0f0;
+  --bg-footer: #ffffff;
+
+  --text-main: #111111;
+  --text-subtle: #666666;
+
+  --border-color: #dddddd;
+}
+
+
+
+/* ===================================================== */
+/* ================= ALLISON THEME ====================== */
+/* ===================================================== */
+
+.theme-allison {
+
+  --theme-primary: #7816b9;
+  --theme-primary-light: #a423fa;
+  --theme-primary-dark: #611594;
+
+  --theme-primary-gradient: linear-gradient(
+    135deg,
+    var(--theme-primary-light),
+    var(--theme-primary),
+    var(--theme-primary-dark)
+  );
+
+  /* same base as root */
+  --bg-main: #181818;
+  --bg-topbar: #111111;
+  --bg-sidebar: #141414;
+  --bg-accent: #1f1f1f;
+  --bg-footer: #111111;
+
+  --text-main: #ffffff;
+  --text-subtle: #aaaaaa;
+
+  --border-color: #2a2a2a;
+}
+
+
+
+/* ===================================================== */
+/* ================= GLASURE THEME ====================== */
+/* ===================================================== */
+
+.theme-glasure {
+
+  --theme-primary: #66c2ff;
+  --theme-primary-light: #9edcff;
+  --theme-primary-dark: #3a9fe0;
+
+  --theme-primary-gradient: linear-gradient(
+    135deg,
+    var(--theme-primary-light),
+    var(--theme-primary),
+    var(--theme-primary-dark)
+  );
+
+  /* slightly darker than root */
+  --bg-main: #121821;
+  --bg-topbar: #0d131b;
+  --bg-sidebar: #101720;
+  --bg-accent: #192330;
+  --bg-footer: #0d131b;
+
+  --text-main: #e6f3ff;
+  --text-subtle: #8aa4b8;
+
+  --border-color: #243344;
+}
+
+
+
+/* ===================================================== */
+/* ================= GREY THEME ========================= */
+/* ===================================================== */
+
+.theme-grey {
+
+  --theme-primary: #7a2f2f;
+  --theme-primary-light: #a54a4a;
+  --theme-primary-dark: #5c2323;
+
+  --theme-primary-gradient: linear-gradient(
+    135deg,
+    var(--theme-primary-light),
+    var(--theme-primary),
+    var(--theme-primary-dark)
+  );
+
+  --bg-main: #2a2a2a;
+  --bg-topbar: #242424;
+  --bg-sidebar: #262626;
+  --bg-accent: #303030;
+  --bg-footer: #242424;
+
+  --text-main: #e0e0e0;
+  --text-subtle: #9a9a9a;
+
+  --border-color: #3a3a3a;
+}
