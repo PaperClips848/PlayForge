@@ -11,14 +11,14 @@ export default function TopBar({ mode, tabs = [], activeTab, setActiveTab }) {
   const navigate = useNavigate();
 
   return (
-    <header className="topbar">
+    <header className={`topbar topbar-${mode}`}>
 
       {/* LEFT: LOGO */}
       <button className="topbar-left" onClick={() => navigate("/")}>
         <Logo />
       </button>
       
-      <div className="topbar-center">
+      <div className={`topbar-center topbar-center-${mode}`}>
 
         {mode === "editor" ? (
 
@@ -58,7 +58,7 @@ export default function TopBar({ mode, tabs = [], activeTab, setActiveTab }) {
 
       {/* RIGHT */}
       <div className="topbar-right">
-
+            
         {/* ✅ Preferences (sliders icon) */}
         <IconButton className="preferences">
           <SlidersHorizontal size={18} />
@@ -69,7 +69,6 @@ export default function TopBar({ mode, tabs = [], activeTab, setActiveTab }) {
           <Plus size={25} strokeWidth={2.5} />
         </IconButton>
 
-        {/* ✅ User Menu */}
         <UserMenu />
 
       </div>

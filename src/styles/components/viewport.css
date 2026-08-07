@@ -1,20 +1,30 @@
 .viewport {
+  width: 90%;
+  height: 90%;
+
   flex: 1;
 
   display: flex;
   align-items: center;
   justify-content: center;
 
-  background: var(--bg-main);
+  /* 1. Base background color (This will be your "white" squares) */
+  background-color: #ffffff;
+
+  /* 2. Overlapping linear gradients to draw the "gray" squares */
+  background-image: 
+    linear-gradient(45deg, #e0e0e0 25%, transparent 25%, transparent 75%, #e0e0e0 75%),
+    linear-gradient(45deg, #e0e0e0 25%, #ffffff 25%, #ffffff 75%, #e0e0e0 75%);
+
+  /* 3. Controls the total size of a 2x2 grid section (20px by 20px squares) */
+  background-size: 40px 40px;
+
+  /* 4. Shifts the second gradient layer by exactly half a grid square to align the checkerboard */
+  background-position: 0 0, 20px 20px;
 }
 
 /* iframe */
 .viewport-frame {
   width: 90%;
   height: 90%;
-
-  border: 1px solid var(--border-color);
-  border-radius: 8px;
-
-  background: black;
 }

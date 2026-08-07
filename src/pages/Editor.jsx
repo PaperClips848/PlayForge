@@ -10,7 +10,10 @@ import "../styles/editor.css";
 
 export default function Editor() {
   const [tabs] = useState([
-    { id: "viewport", title: "Viewport", type: "viewport" }
+    { id: "viewport", title: "Viewport", type: "viewport" },
+    { id: "sprites", title: "Sprites", type: "pixel_editor" },
+    { id: "main.js", title: "Main.js", type: "code_editor" },
+    { id: "style.css", title: "Style.css", type: "code_editor" },
   ]);
 
   const [activeTab, setActiveTab] = useState("viewport");

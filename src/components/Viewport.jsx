@@ -13,11 +13,11 @@ export default function Viewport() {
   return (
     <div className="viewport">
 
-      <iframe
+      {/* <iframe
         className="viewport-frame"
         srcDoc={html}  // ✅ live preview
         title="Game Preview"
-      />
+      /> */}
 
     </div>
   );

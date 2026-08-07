@@ -10,6 +10,8 @@
   --theme-primary-light: #fbbf24;   /* lighter amber */
   --theme-primary-dark: #d97706;    /* deeper orange */
 
+  --theme-accent: #24dbfb59;  /* accent color for highlights */
+
   --theme-primary-gradient: linear-gradient(
     135deg,
     var(--theme-primary-light),

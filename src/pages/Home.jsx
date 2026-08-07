@@ -8,7 +8,7 @@ import { Swords, Car, Target, Brain, Flame } from "lucide-react";
 
 import Card from "../components/Card";
 
-export default function Layout({ children }) {
+export default function Layout({ children}) {
   return (
     <div className="app">
 
