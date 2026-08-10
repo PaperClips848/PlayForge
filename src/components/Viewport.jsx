@@ -1,6 +1,6 @@
 import "../styles/components/viewport.css";
 
-export default function Viewport() {
+export default function Viewport({ canvasRef }) {
   const html = `
     <!DOCTYPE html>
     <html>
@@ -13,11 +13,7 @@ export default function Viewport() {
   return (
     <div className="viewport">
 
-      {/* <iframe
-        className="viewport-frame"
-        srcDoc={html}  // ✅ live preview
-        title="Game Preview"
-      /> */}
+      <canvas ref={canvasRef}/>
 
     </div>
   );

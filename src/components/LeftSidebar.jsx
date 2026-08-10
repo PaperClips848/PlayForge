@@ -23,20 +23,14 @@ export default function LeftSidebar({ mode }) {
 
         {mode === "editor" ? (
           <>
-            <div className="section-title">Tools</div>
-
-            <div className="sidebar-item">Select</div>
-            <div className="sidebar-item">Move</div>
-            <div className="sidebar-item">Draw</div>
-            <div className="sidebar-item">Erase</div>
-
-            <div className="section-divider" />
-
-            <div className="section-title">Assets</div>
-
-            <div className="sidebar-item">Sprites</div>
-            <div className="sidebar-item">UI</div>
-            <div className="sidebar-item">Sounds</div>
+            <div className='Class-Container' style={{marginTop: '60px', display: 'flex', flexDirection: 'column', gap: '10px'}}>
+              <div className='Class-Label' id='player'>
+                Player
+              </div>
+              <div className='Class-Label' id='camera'>
+                Camera
+              </div>
+            </div>
           </>
         ) : (
           <>

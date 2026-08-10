@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useRef, useEffect } from "react";
 
 import TopBar from "../components/TopBar";
 import LeftSidebar from "../components/LeftSidebar";
@@ -6,9 +6,25 @@ import RightSidebar from "../components/RightSidebar";
 
 import Viewport from "../components/Viewport";
 
+import EditorEngine from "../scripts/editor.js";
+
 import "../styles/editor.css";
 
 export default function Editor() {
+
+  let canvasRef = useRef(null);
+
+  useEffect(() => {
+    if(!canvasRef.current) return;
+
+    const engine = new EditorEngine(canvasRef.current);
+    engine.start();
+
+    return () => {
+      engine.stop();
+    };
+  }, []);
+
   const [tabs] = useState([
     { id: "viewport", title: "Viewport", type: "viewport" },
     { id: "sprites", title: "Sprites", type: "pixel_editor" },
@@ -19,6 +35,7 @@ export default function Editor() {
   const [activeTab, setActiveTab] = useState("viewport");
 
   return (
+
     <div className="editor-layout">
 
       {/* ✅ TOPBAR (logo + tabs will go inside later) */}
@@ -47,7 +64,7 @@ export default function Editor() {
 
           {/* ✅ VIEWPORT */}
           <div className="editor-viewport">
-            <Viewport />
+            <Viewport canvasRef={canvasRef} />
           </div>
 
           {/* ✅ CONSOLE */}
